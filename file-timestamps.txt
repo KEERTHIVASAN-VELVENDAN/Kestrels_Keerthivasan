@@ -1,0 +1,42 @@
+total 48
+-rw-r--r--@ 1 kvasan  staff     0 Aug 31 19:30 file-timestamps.txt
+-rw-r--r--@ 1 kvasan  staff     0 Aug 31 19:25 project-log.txt
+drwxr-xr-x@ 5 kvasan  staff   160 Aug 31 19:07 assets
+-rw-r--r--@ 1 kvasan  staff  5197 Aug  5 23:34 signup.html
+-rw-r--r--@ 1 kvasan  staff  4584 Aug  3 19:11 sign_in.html
+-rw-r--r--@ 1 kvasan  staff     0 Aug  3 19:07 terms.html
+-rw-r--r--@ 1 kvasan  staff  5371 Aug  3 18:58 index.html
+
+./assets:
+total 0
+drwxr-xr-x@ 4 kvasan  staff  128 Aug  6 00:48 css
+drwxr-xr-x@ 6 kvasan  staff  192 Aug  3 13:58 images
+
+./assets/css:
+total 24
+-rw-r--r--@ 1 kvasan  staff    64 Aug  6 00:48 02_08_2025 (Hackathon Website).code-workspace
+-rw-r--r--@ 1 kvasan  staff  7129 Aug  6 00:48 style.css
+
+./assets/images:
+total 7664
+drwxr-xr-x@  5 kvasan  staff      160 Aug  3 13:59 signup
+drwxr-xr-x@ 10 kvasan  staff      320 Aug  2 20:56 lottie
+-rw-r--r--@  1 kvasan  staff  3922856 Aug  2 19:16 background.png
+-rw-r--r--@  1 kvasan  staff        0 Aug  2 17:20 investerra-logo.png
+
+./assets/images/signup:
+total 0
+-rw-r--r--@ 1 kvasan  staff  0 Aug  3 13:59 cancel.json
+-rw-r--r--@ 1 kvasan  staff  0 Aug  3 13:59 create.json
+-rw-r--r--@ 1 kvasan  staff  0 Aug  3 13:58 pixel-pc.json
+
+./assets/images/lottie:
+total 1464
+-rw-r--r--@ 1 kvasan  staff  246040 Aug  2 20:56 Friends.json
+-rw-r--r--@ 1 kvasan  staff   80030 Aug  2 19:55 chat-person-2.json
+-rw-r--r--@ 1 kvasan  staff   36137 Aug  2 19:55 chat-person-1.json
+-rw-rw-r--@ 1 kvasan  staff  100238 Aug  2 16:05 piggy-bank.json
+-rw-rw-r--@ 1 kvasan  staff   46789 Aug  2 16:04 money-bag.json
+-rw-rw-r--@ 1 kvasan  staff   25642 Aug  2 16:04 coin-wing.json
+-rw-rw-r--@ 1 kvasan  staff    8381 Aug  2 15:59 track-progress.json
+-rw-rw-r--@ 1 kvasan  staff  184751 Aug  2 15:57 treasure-chest.json

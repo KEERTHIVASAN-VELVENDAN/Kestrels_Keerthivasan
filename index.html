@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InvesTerra – Gamified Finance Learning</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://unpkg.com/lottie-web@5.7.4/build/player/lottie.min.js"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="section section-hero codedex-style">
+    <!-- HEADER -->
+    <header class="hero-header">
+      <img src="assets/images/investerra-logo.png" alt="InvesTerra Logo" class="logo" />
+      <h1 class="investerra-title">InvesTerra</h1>
+    </header>
+  
+    <!-- MAIN CONTENT -->
+    <div class="hero-content">
+      <p class="hero-subtitle">START YOUR</p>
+      <h1 class="hero-title">Finance<br />Adventure</h1>
+      <p class="hero-tagline">The most fun and beginner-friendly way to learn about finance ✨</p>
+      <a href="signup.html" class="btn-start">Get Started</a>
+    </div>
+
+    <!-- Optional Scroll Indicator -->
+    <div class="scroll-indicator">&#x21E3;</div>
+  </section>
+
+  <!-- Make Friends Section -->
+  <section class="section section-feature alt-bg make-friends-section">
+    <div class="make-friends-content">
+      <div class="text-content">
+        <h2>Make friends along the way</h2>
+        <p>Building is so much better together than alone. Join our community forum and Discord to give and receive help, collaborate on projects, and connect over shared passions.</p>
+      </div>
+      <div class="chat-visuals">
+        <!-- Bubble One -->
+        <div class="chat-bubble bubble-one">
+          <p>I’ve been learning finance and wanna try InvesTerra!! Anyone wanna team up?</p>
+          <div id="chat-person-1" class="avatar-right lottie-avatar"></div>
+        </div>
+  
+        <!-- Bubble Two -->
+        <div class="chat-bubble bubble-two">
+          <div id="chat-person-2" class="avatar-left lottie-avatar"></div>
+          <p>Super interested!! Just messaged you :)</p>
+        </div>
+  
+        <!-- Community Table -->
+        <div id="friends-animation" class="community-table" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>  
+
+  <!-- Features Section -->
+  <section id="features" class="section section-feature">
+    <div class="content">
+      <h2>Gamified Learning Journey</h2>
+      <p>Embark on quests and challenges to learn finance. Earn points and unlock new <strong>levels</strong> and <strong>badges</strong> as you progress.</p>
+    </div>
+    <div id="money-bag-animation" class="layer-img feature-img" aria-hidden="true"></div>
+  </section>
+
+  <section class="section section-feature alt-bg">
+    <div class="content">
+      <h2>Build Wealth Skills</h2>
+      <p>Learn to save and invest with interactive simulations. Watch your virtual savings grow from a piggy bank to a vault of <strong>treasure</strong>!</p>
+    </div>
+    <div id="piggy-bank-animation" class="layer-img feature-img piggy" aria-hidden="true"></div>
+    <div id="coin-alt-animation" class="layer-img flying-coin coin-alt" aria-hidden="true"></div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="section section-cta">
+    <div class="content">
+      <h2>Join InvesTerra Today</h2>
+      <p>Ready to master financial literacy in a fun, gamified world? Join <strong>InvesTerra</strong> and start your adventure now!</p>
+      <a href="signup.html" class="btn-start">Start Learning For Free</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4 class="footer-heading">LEARN</h4>
+        <ul class="footer-links">
+          <li><a href="#">Crypto</a></li>
+          <li><a href="#">Smart Contracts</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <footer class="footer-section">
+    <div class="footer-content">
+      <ul class="footer-links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Help Centre</a></li>
+        <li><a href="#">Accessibility</a></li>
+        <li><a href="#">Community Guidelines</a></li>
+        <li><a href="#">Report an Issue</a></li>
+      </ul>
+  
+      <div class="footer-logo">
+        <h1>InvesTerra</h1>
+      </div>
+  
+      <div class="footer-bottom">
+        <p>© 2025 InvesTerra. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>    
+
+  <!-- Lottie Animations -->
+  <script>
+    const loadLottie = (id, path, width = 200, height = 200) => {
+      const container = document.getElementById(id);
+      if (container) {
+        lottie.loadAnimation({
+          container: container,
+          renderer: 'svg',
+          loop: true,
+          autoplay: true,
+          path: path,
+          rendererSettings: { preserveAspectRatio: "xMidYMid meet" }
+        });
+        container.style.width = `${width}px`;
+        container.style.height = `${height}px`;
+      }
+    };
+    loadLottie("chat-person-1", "assets/images/lottie/chat-person-1.json", 70, 70);
+    loadLottie("chat-person-2", "assets/images/lottie/chat-person-2.json", 70, 70);
+    
+  </script>
+</body>
+</html>
